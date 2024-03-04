@@ -6,3 +6,5 @@
 - Replit Coding: https://replit.com/@LoganJordan6/internal-27-and-28#main.py
 
 - Tutorial for Wordle Clone: https://realpython.com/python-wordle-clone/#demo-your-python-wordle-clone
+
+- wordle🗒️Testing and 🪳Debugging Logbook: https://docs.google.com/spreadsheets/d/1qsfp7ikrhoBQe2okq81DbjK8xg0dSLzlY3uhKkT7m0E/edit#gid=2070249123
